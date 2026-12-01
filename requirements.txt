@@ -1,4 +1,4 @@
-gurobipy==13.0.3
+gurobipy==14.0.0
 numpy==2.4.6
 scipy==1.17.1
 pandas==3.1.0
